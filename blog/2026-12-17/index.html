@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>WEEK OF 2026&#x2F;12&#x2F;17 - Mobile Team Presentation - MORE Playtesting for Preview #5 - Friday Night Funkin&#x27; - The Funkin&#x27; Crew Inc.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <link rel="stylesheet" href="https://funkin.me/styles/style.css" />
+  <meta property="og:title" content="WEEK OF 2026&#x2F;12&#x2F;17 - Mobile Team Presentation - MORE Playtesting for Preview #5 - Friday Night Funkin&#x27; - The Funkin&#x27; Crew Inc." />
+  <meta property="og:description" content="Hey hey hey!! Moon here, your favorite, one and only Mobile Team Lead!
+Today, we’re releasing our newest public playtesting build on all platforms: Feature Preview #5.
+With all of your feedback and special test…" />
+  <meta property="og:site_name" content="funkin.me">
+  <meta property="og:type" content="website" />
+  <meta property="og:image"
+    content="https://user-images.githubusercontent.com/22229331/213636577-8983e46c-fbf0-43e3-86e6-4797ae3ef59e.gif" /><meta property="og:url" content="https:&#x2F;&#x2F;funkin.me&#x2F;blog&#x2F;2026-12-17&#x2F;" /><meta name="theme-color" content="#ff1cb0">
+
+</head>
+
+<body class="flex flex-col">
+
+  
+  <!-- Just to keep whitespace lol! -->
+  
+  <!---->
+
+  <marquee scrolldelay="6" truespeed="true" scrollamount="1" class="text-gray-100">
+    friday night funkin' - the funkin' crew inc. 2026
+  </marquee>
+
+  <div class="max-w-5xl w-full mx-auto">
+    <nav class="flex max-sm:flex-col items-center gap-4 py-2 *:no-underline">
+      <a href="https:&#x2F;&#x2F;funkin.me" class="text-gray-50 grow">
+        <i class="i-mdi-home"></i>
+        The Funkin' Crew Inc.
+      </a>
+      <a href="https://kickstarter.funkin.me" target="_blank" class="text-gray-50">
+        Kickstarter Backer Portal
+        <i class="sm i-mdi-open-in-new"></i>
+      </a>
+      <a href="https://funkin.me/kickstarter-support/" class="text-gray-50">
+        Kickstarter Support
+      </a>
+      <a href="https://thekade.net/funkin-cookbook" target="_blank" class="text-gray-50">
+        Modding Tutorials
+        <i class="sm i-mdi-open-in-new"></i>
+      </a>
+      <a href="https://funkin.me/blog/" class="text-gray-50">Blog</a>
+      <a href="/atom.xml">
+        <i class="i-mdi-rss"></i>
+      </a>
+      <a href="https://github.com/FunkinCrew/funkin.me" target="_blank" class="text-gray-50">
+        <i class="i-mdi-github"></i>
+      </a>
+    </nav>
+
+    <marquee class="text-gray-100 my-4">
+      <em>
+        Latest blog post: <a href="https://funkin.me/blog/2026-12-17/">WEEK OF 2026&#x2F;12&#x2F;17 - Mobile Team Presentation - MORE Playtesting for Preview #5</a>
+      </em>
+    </marquee>
+  </div>
+
+  <main class="max-w-5xl w-full mx-auto prose prose-invert px-2 sm:px-0 leading-6">
+    
+<article class="bg-gray-920 rounded p-8 mb-4">
+
+  <hgroup class="container mb-5">
+    <h1>WEEK OF 2026&#x2F;12&#x2F;17 - Mobile Team Presentation - MORE Playtesting for Preview #5</h1>
+    <p>
+      19&nbsp;minute&nbsp;read
+      - Published&nbsp;on:&nbsp;2026&#x2F;12&#x2F;17
+    </p>
+  </hgroup>
+
+  <details class="sticky toc group">
+    <summary role="button">
+      Table of Contents
+      <i class="i-mdi-chevron-right group-open:i-mdi-chevron-down text-gray-200"></i>
+    </summary>
+    
+
+    <ul class="not-prose">
+      
+      <li>
+        <a href="https://funkin.me/blog/2026-12-17/#bgfx-renderer" onclick="close_toc()">BGFX Renderer</a>
+        
+        <ul>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#what-is-it" onclick="close_toc()">What is it?</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#why-switch" onclick="close_toc()">Why switch?</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#openfl-s-abstraction" onclick="close_toc()">OpenFL’s Abstraction</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#shaders" onclick="close_toc()">Shaders</a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <a href="https://funkin.me/blog/2026-12-17/#miniaudio" onclick="close_toc()">MiniAudio</a>
+        
+        <ul>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#what-is-it-1" onclick="close_toc()">What is it?</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#openal-vs-miniaudio" onclick="close_toc()">OpenAL vs. MiniAudio</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#audio-streaming" onclick="close_toc()">Audio Streaming</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#audio-filters-modding" onclick="close_toc()">Audio Filters + Modding</a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <a href="https://funkin.me/blog/2026-12-17/#the-cutscene-overhaul" onclick="close_toc()">The Cutscene Overhaul</a>
+        
+        <ul>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#in-game-cutscenes" onclick="close_toc()">In-game cutscenes</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#playlist-system" onclick="close_toc()">Playlist System</a>
+          </li>
+          
+          <li>
+            <a href="https://funkin.me/blog/2026-12-17/#cutscenes-backwards-compatibility" onclick="close_toc()">Cutscenes Backwards Compatibility</a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <a href="https://funkin.me/blog/2026-12-17/#general-backwards-compatibility" onclick="close_toc()">General Backwards Compatibility</a>
+        
+      </li>
+      
+      <li>
+        <a href="https://funkin.me/blog/2026-12-17/#how-can-i-try-this-for-myself" onclick="close_toc()">How can I try this for myself?</a>
+        
+      </li>
+      
+    </ul>
+
+    
+  </details>
+
+  <p>Hey hey hey!! Moon here, your favorite, one and only Mobile Team Lead!</p>
+<p>Today, we’re releasing our newest public playtesting build on all platforms: <strong>Feature Preview #5</strong>.</p>
+<p>With all of your feedback and special testing from our Contributors, we’ve prepared a brand new playtesting build on all platforms, including exciting stuff like BGFX, MiniAudio, and a Cutscene Overhaul. All of which we will get into pretty soon!</p>
+<p>With these new builds comes a lot of nerd talk as the Mobile Team’s programmers showcase their latest work!</p>
+<p>Now, let’s leave the stage to <strong>Karim</strong>, <strong>Jigsaw</strong>, and <strong>sector</strong>, woop woop!</p>
+<h2 id="h2-bgfx-renderer" class="relative">
+    <div class="absolute heading-anchor" id="bgfx-renderer"></div>
+    BGFX Renderer
+  </h2>
+  
+<p>Hello! <strong>Karim</strong> here, along with my child I’ve been raising for a long while!</p>
+<p>Introducing, what I think might deserve the title of the biggest change the game’s backend has received this year, <strong>BGFX</strong>!</p>
+<h3 id="h3-what-is-it" class="relative">
+    <div class="absolute heading-anchor" id="what-is-it"></div>
+    What is it?
+  </h3>
+  
+<p>What is BGFX you may be asking? <strong><a rel="external" href="https://github.com/bkaradzic/bgfx">BGFX</a></strong> is a cross-platform graphics library that provides a universal API to perform graphics work with multiple graphics backends, including OpenGL, Direct3D 11, Direct3D 12, Vulkan and Metal.</p>
+<p>Its purpose is to replace the legacy aging OpenGL the game has been running on with its own functions layer that bridges the gaps between all those backends, exposes new features from the modern backends, and has very minimal overhead as it isn’t a translation layer but rather a minimal abstraction layer covering these backends.</p>
+<p>That makes it unlike a similar and more well-known library, <strong><a rel="external" href="https://github.com/google/angle">ANGLE</a></strong>. While ANGLE does allow using graphics backends like Vulkan and Metal, it’s still stuck with OpenGL’s low level API and what that old uncle is designed for.</p>
+<p>BGFX is actively maintained, and used by big games such as:</p>
+<ul>
+<li>Minecraft Bedrock Edition</li>
+<li>Crypt of the NecroDancer</li>
+<li>Metal Gear Solid 4: Guns of the Patriots (2026 Remaster)</li>
+</ul>
+<p>So it has proven itself capable for cross-platform games, like ours!</p>
+<p>Now some of you are probably wondering: “But if OpenGL works fine, why go through the hassle of changing the whole renderer?” Well time to dig into all the whys!</p>
+<h3 id="h3-why-switch" class="relative">
+    <div class="absolute heading-anchor" id="why-switch"></div>
+    Why switch?
+  </h3>
+  
+<p>OpenGL has been deprecated on Apple’s devices for years in favor of Metal. On top of that, features like Compressed GPU Textures, Render Textures, Multiple Render Targets (MRT) either perform poorly on OpenGL, or aren’t supported properly.</p>
+<p>On OpenGL, we were locked away from cool features that we can now finally use, such as multi-threaded rendering.</p>
+<p>With BGFX, each target uses the following backend:</p>
+<ul>
+<li><strong>Windows</strong>: Direct3D11</li>
+<li><strong>MacOS &amp; iOS</strong>: Metal</li>
+<li><strong>Linux &amp; Android</strong>: Vulkan</li>
+</ul>
+<p>All of these platforms still have OpenGL (via BGFX) as a fallback in case the hardware running the game does not support any of these.</p>
+<p>As for the improvements we are getting now:</p>
+<p>Apple’s deprecated support for OpenGL was so slow that we got almost double the FPS on a filter-heavy scene using Metal through BGFX <strong>(20~30 FPS -&gt; 60 FPS stable)</strong>. The main bottleneck was how horribly GLFramebuffer worked on Apple’s drivers! That also means things that are often rendered as a texture through a frame buffer (such as flixel-animate characters) now perform way better, which is a lot of the scenes in-game!</p>
+<p>On top of that, we've had HiDPI on macOS disabled for months due to a big performance hit caused by OpenGL, but it’s finally back with BGFX! Not to mention better thermals and power consumption!</p>
+<p>Technically, every Windows device that can still breathe in 2026 should have DirectX 11 support. On top of being faster than OpenGL, DirectX 11 has far better driver support so odd issues such as black screen flickering in fullscreen and tabbing in/out won’t happen anymore.</p>
+<p>Linux users will finally be able to run the game better using Vulkan.</p>
+<p>Some Android manufacturers like Samsung have implemented ANGLE on the system level, so the game was technically already running Vulkan there through translation layers. Therefore, the difference might be less noticeable, but older Android devices still running raw OpenGL should see a bigger gap!</p>
+<p>BGFX as our rendering backend opens doors for so many features in the future:</p>
+<ul>
+<li>Desktop will be able to use Compressed GPU Textures like Mobile does for lower VRAM usage!</li>
+<li>NanoVG can be implemented for vector rendering &amp; potentially replace Cairo to make text rendering more robust!</li>
+<li>We can add an MSAA option for crisper visuals!</li>
+<li>We could implement DLSS for umm… very organic and beautiful art, I guess…</li>
+</ul>
+<img src="/img/2026-12-17/pre5 bgfx dlss.png" style="width:1000px;"/>
+</img>
+<h3 id="h3-openfl-s-abstraction" class="relative">
+    <div class="absolute heading-anchor" id="openfl-s-abstraction"></div>
+    OpenFL’s Abstraction
+  </h3>
+  
+<p>OpenFL has great abstraction for using different renderers (Cairo, DOM, Context3D…)</p>
+<p>But the hardware accelerated renderer had none. It’s built all around OpenGL, and removing OpenGL was out of the question because that is still needed for the HTML5 target. So we had to split Context3D apart!</p>
+<p>Now Context3D holds an instance to either BGFX or OpenGL Context3D, which is used to make all the function calls inside of it. Both are designed to stay in sync through the IContext3D interface.</p>
+<p>And <code>openfl.display.OpenGLRenderer</code> is replaced by <code>openfl.display.Context3DRenderer</code>, which is abstracted similarly to Context3D. There’s an interface named <code>IContext3DRenderer</code> that both <code>openfl.display.OpenGLRenderer</code> and <code>openfl.display.BGFXRenderer</code> implement, then <code>openfl.display.Context3DRenderer</code> holds an instance of either of them depending on the backend we’re using.</p>
+<p>You may notice that classes such as <code>VertexBuffer3D</code>, <code>IndexBuffer3D</code>, <code>Program3D</code>, <code>TextureBase</code>, and <code>Shader</code> aren’t abstracted cleanly like <code>Context3D</code> is… They are not final I promise! Don’t put a bounty on my head! I will be fixing that! Right after I escape the basement Moon put me in!</p>
+<h3 id="h3-shaders" class="relative">
+    <div class="absolute heading-anchor" id="shaders"></div>
+    Shaders
+  </h3>
+  
+<p>Now going into more technical stuff! Shaders, shaders, shaders… we all know ‘em, and we all love ‘em!</p>
+<p>Going into BGFX, shaders work a bit differently…</p>
+<p>Since BGFX must run our shaders on all the different backends it has, its shader compilation path is a tad bit more complicated than what we are used to in GLSL. It uses its own shader compiler tool named <strong>ShaderC</strong> along with a giant pre-processor macro named <code>bgfx_shader.sh</code> to bridge the gap between all the different Shading Languages needed for each backend. You would still write in GLSL style and syntax, and then ShaderC converts &amp; compiles it for other shading languages for each backend (GLSL for OpenGL, HLSL for Direct3D, Spir-V for Vulkan, MSL for Metal).</p>
+<p>And since our shaders now have to compile to HLSL, HLSL’s strictness and limitations now apply to our GLSL shaders…</p>
+<p>Let’s dive into how things changed with some good news at the end!</p>
+<p>On the GPU, a uniform always takes 4 slots. BGFX decided to remove many uniform types because a float uniform you would only use 1 slot with would leave 3 unused slots, which is seen as bad practice.</p>
+<p>Therefore, the following uniforms were removed by BGFX:</p>
+<ul>
+<li>float</li>
+<li>vec2</li>
+<li>vec3</li>
+<li>int</li>
+<li>ivec2</li>
+<li>ivec3</li>
+<li>ivec4</li>
+<li>bool</li>
+<li>bvec2</li>
+<li>bvec3</li>
+<li>bvec4</li>
+<li>struct uniforms</li>
+<li>mat2</li>
+</ul>
+<p>And sampler2D uniforms are defined through the SAMPLER2D macro with their sampler slot index defined at the end instead of a normal uniform.</p>
+<img src="/img/2026-12-17/pre5 bgfx sampler2d.png" style="width:300px;"/>
+</img>
+<p>Vertex shaders’ <code>attributes</code> and <code>varying</code> are defined by $input and $output macros and also require defining their types in a separate file called a varying definition.</p>
+<img src="/img/2026-12-17/pre5 bgfx attributes.png" style="width:1000px;"/>
+</img>
+<p>Also, some initializers, functions and arithmetics are different:</p>
+<img src="/img/2026-12-17/pre5 bgfx differences.png" style="width:600px;"/>
+</img>
+<p>Now the good news! Of course we want to keep as many mod shaders working as we can, especially for the people who went through the hell of learning how to write them… so we did our best to wire up a converter that can handle most of these issues automatically and convert the shader into one that BGFX can read easy-peasy! However, that converter sadly couldn’t cover some of the cases ShaderC expects:</p>
+<ul>
+<li>You cannot read/write <code>gl_FragColor</code> outside of the main function</li>
+<li>Vector and Matrix multiplication must still go through the <code>mul()</code> function.</li>
+</ul>
+<p>In the future, we might switch to an alternative to ShaderC (something like <strong><a rel="external" href="https://github.com/bartcich/bgfx.slang">Slang</a></strong>, or <strong><a rel="external" href="https://github.com/shokado/shokado">Shokado</a></strong>) that does not have these issues. But at the moment, this is what we are able to use.</p>
+<p>Moving on, the preloader and hot reload screen now pre-compile shaders to smoothen menu transitions and level loading! If a shader fails to compile, it reports it in place on the menu instead of suddenly crashing you! (You still would crash when you load the shader, but you would see it coming)</p>
+<p>BGFX is still experimental, and as of now it is only in its first phase: getting it to run the game the way OpenGL did without bugs! There is so much potential for additions, improvements, and features we can take advantage of after its initial release!</p>
+<p>Finally, I’d like to thank the maintainer of BGFX, <strong>bkaradzic</strong>, and its contributors for such an amazing library and helping with some of the bugs we ran into during development!</p>
+<img src="/img/2026-12-17/pre5 bgfx gf.png" style="width:500px;"/>
+</img>
+<h2 id="h2-miniaudio" class="relative">
+    <div class="absolute heading-anchor" id="miniaudio"></div>
+    MiniAudio
+  </h2>
+  
+<p>Hey, it’s <strong>Jigsaw</strong> here to talk about MiniAudio.</p>
+<h3 id="h3-what-is-it-1" class="relative">
+    <div class="absolute heading-anchor" id="what-is-it-1"></div>
+    What is it?
+  </h3>
+  
+<p><strong><a rel="external" href="https://miniaud.io/">MiniAudio</a></strong> is an audio playback and capture library written in C, in a single source file and has no external dependencies.</p>
+<p>I’ve been working for quite some time on switching the audio backend from OpenAL Soft to MiniAudio.</p>
+<p>Why? Well OpenAL as an audio backend is really really old. It was first released in the 2000s. Although OpenAL’s age doesn’t matter too much, its API has been limiting what Funkin’ could actually do and how well it could perform. Not only that, but MiniAudio also has better, crisper in-game audio quality with less latency.</p>
+<h3 id="h3-openal-vs-miniaudio" class="relative">
+    <div class="absolute heading-anchor" id="openal-vs-miniaudio"></div>
+    OpenAL vs. MiniAudio
+  </h3>
+  
+<p>First thing’s first, OpenAL is configured with 40 ms of latency, while MiniAudio has half of that by default, with room to be tweaked further for even <em>less</em> latency.</p>
+<p>While Funkin’ has been loading uncompressed PCM frames as its AudioBuffers, OpenAL has been copying these PCM frames over and over to its own buffers. This was causing a lot of lag spikes even with the audio buffer preloaded.</p>
+<p>MiniAudio also has the ability to copy these PCM frames, but we have the way better option of not using it. As a comparison, initializing 3 fresh sources with cached buffers (Like the usual instrumental and 2 Vocal files) took <strong>OpenAL 5.3636 milliseconds</strong> while <strong>MiniAudio took 0.0330 milliseconds</strong>. Keep in mind that this is on my M5 Macbook, which already runs very fast.</p>
+<p>On top of OpenAL’s high latency, working with its API to implement videos and visualizers has been very difficult. Whereas with MiniAudio, it has been a literal piece of cake! MiniAudio has a dedicated API called <code>ma_audio_ring_buffer</code>, which is so easy to use that it only took 30 minutes to fully implement with testing.</p>
+<p>To get visualizers working, it took a bit to rewrite the whole system. Alongside implementing support for MiniAudio, I also had to rewrite how the visualizers look and work as a whole (which improved its performance by a lot).</p>
+<p>After I finished that, I had a revelation that I could use the same system as videos. I had the ring buffer write the PCM frames from the current processed sound frames, and then passed them to the FFT to process them. Since the visualizer only uses the sound’s processed frames, it has almost no impact on performance whatsoever. As a bonus, visualizers on HTML5 now match the behavior on native as opposed to using different implementations like before.</p>
+<p>With MiniAudio’s help, I also managed to add some upgrades to FlxSound such as proper panning and proper looping for tracks like the main menu music! FlxSound no longer uses OpenFL’s SoundChannel but instead Lime’s AudioSource. I made this change because each time the SoundChannel called play, it was making a whole new Lime AudioSource in order to play/resume it. Not only that, but the SoundChannel was adding delay and causing lag spikes during my source initializing tests.</p>
+<h3 id="h3-audio-streaming" class="relative">
+    <div class="absolute heading-anchor" id="audio-streaming"></div>
+    Audio Streaming
+  </h3>
+  
+<p>Now this is the real juicy stuff. Audio streaming allows for audio to not be fully loaded into the memory, which helps A LOT when loading long music tracks.</p>
+<p>Funkin’ has been missing out on this feature since the game was first made! We didn’t really have a way to properly add this until MiniAudio was introduced.</p>
+<p>MiniAudio has this thing called <code>ma_decoder</code> which, as you can tell from its name, decodes the compressed audio files into PCM frames. It can be set as the sound’s data source, which allows the audio to be streamed.</p>
+<p>It has 2 modes for different use cases: file streaming and memory streaming. Initially we wanted to use file streaming, but after further testing we realized that audio can glitch and desync when the disk is under heavy load.</p>
+<p>This is where memory streaming comes in, as it is faster than file streaming and doesn't have the issues found in file streaming. The tradeoff with memory streaming is that you still have to load the compressed audio into RAM, so insanely long 23 hour files won’t load instantly. However, you can still load about 2 hours of playback with around 100 MB of RAM, which is pretty good.</p>
+<p>From my testing with an instrumental and two vocal files, <strong>file streaming took 0.3782 milliseconds</strong> while <strong>memory streaming took 1.0157 milliseconds</strong>. This small difference is fine, considering that streamed bytes are properly loaded in the game’s new loading screens (as long as you properly query your assets).</p>
+<p>Of course, I want to thank the author of MiniAudio himself, <strong>Mackron</strong>, and two of our own Contributors <strong>Trayfellow</strong> and <strong>Pooki-LTSC</strong>. I wouldn’t be able to make this implementation as flawless as it is without them.</p>
+<h3 id="h3-audio-filters-modding" class="relative">
+    <div class="absolute heading-anchor" id="audio-filters-modding"></div>
+    Audio Filters + Modding
+  </h3>
+  
+<p>Hi! It’s <strong>Moon</strong> again! Intruding into Jigsaw’s part of the blog.</p>
+<p>Audio Filters are basically special effects you can apply to an existing sound. If you want to add a Reverb filter to your sound, you can!</p>
+<p>Why am I here? Well, after Jigsaw’s masterful implementation of Audio Filters where he added a bunch of built-in filters to lime (LowPass, HighPass, Reverb, etc…), I made a special processed filter that modders can use to make their own custom filters, no strings attached.</p>
+<p>“How do I use this?” All you need to do is extend a class called <code>BridgeFilterProcessor</code> which has a process function you can use to implement any math process for the audio. Then you pass that to a <code>BridgeFilter</code>, essentially creating your own filter.</p>
+<p>And once you are done, all you need to do is apply it like this:</p>
+<img src="/img/2026-12-17/pre5 audiofilter apply.png" style="width:600px;"/>
+</img>
+<p>Though I have to note, HScript is too slow to process your average filter, so if you don’t want to use helper functions from <code>DSPUtil</code>, you’re gonna have to use CPPIA instead!</p>
+<p>That’s not all however, as audio filters have built-in input and output nodes you can take advantage of, especially in filter chaining! We have a chaining filter class that modders can extend for ease of use, but if you want to make your own, that is possible too!</p>
+<p>A very good example of this is a RadioFilter that uses a HighPass filter as an input node, and LowPass filter as an output node. That same HighPass filter would take a small custom-made DriveFilter as an input node, while that DriveFilter takes the LowPass as its own input node, creating a radio effect with adjustable crunchiness!</p>
+<p>Moddable audio filters and audio filters in general allow you to make very fun effects!</p>
+<p>Here are some demos I made, featuring <strong><a rel="external" href="https://gamebanana.com/mods/734431">Vs. Vamp</a></strong>!</p>
+<h4 id="h4-vs-vamp-middle-note-miss-effect-gate-lowpass" class="relative">
+    <div class="absolute heading-anchor" id="vs-vamp-middle-note-miss-effect-gate-lowpass"></div>
+    Vs. Vamp middle note miss effect (Gate + LowPass!)
+  </h4>
+  
+<video src="/img/2026-12-17/pre5 vamp filter.mp4" controls="controls">
+</video>
+<h4 id="h4-spatial-effects-for-stickers" class="relative">
+    <div class="absolute heading-anchor" id="spatial-effects-for-stickers"></div>
+    Spatial effects for stickers
+  </h4>
+  
+<video src="/img/2026-12-17/pre5 spatial stickers.mp4" controls="controls">
+</video>
+<h4 id="h4-roses-but" class="relative">
+    <div class="absolute heading-anchor" id="roses-but"></div>
+    Roses but…?
+  </h4>
+  
+<video src="/img/2026-12-17/pre5 roses but.mp4" controls="controls">
+</video>
+<h2 id="h2-the-cutscene-overhaul" class="relative">
+    <div class="absolute heading-anchor" id="the-cutscene-overhaul"></div>
+    The Cutscene Overhaul
+  </h2>
+  
+<p>Hi, it's <strong>sector</strong>. Have you ever wished for a better way to code/add/play cutscenes in the game? That’s what I've been working on for a while: a whole new system for adding and handling any sort of cutscenes!</p>
+<h3 id="h3-in-game-cutscenes" class="relative">
+    <div class="absolute heading-anchor" id="in-game-cutscenes"></div>
+    In-game cutscenes
+  </h3>
+  
+<p>So, did you know that the game literally has no ready-to-use way for scripting and playing in-game cutscenes? Like, you have to handle it all by yourself with a bunch of timers which isn’t cool… but the overhaul solves that!</p>
+<p>The game now has a Cutscene class which acts as a base class for scripting cutscenes. The process is similar to using the scripted song class. You import the class, extend it and pass the ID to the constructor.</p>
+<p>Also there is now a CutsceneSequence which is a better alternative to using countless timers. Currently, it is just a barebones implementation to simulate a timeline of sorts, but soon we’ll have typed sequences which will make modding a lot more convenient!</p>
+<p>Here’s an example of a cutscene from the <strong><a rel="external" href="https://gamebanana.com/mods/689006">Nightmare Funkin’</a></strong> mod ported to the new scripted cutscene system:</p>
+<video src="/img/2026-12-17/pre5 nightmare sequence.mov" controls="controls">
+</video>
+<video src="/img/2026-12-17/pre5 nightmare pico skip.mov" controls="controls">
+</video>
+<p>You may be asking: “How do I play my cutscenes? Are there any new updates to that?”</p>
+<p>Well this will be explained in the next part…</p>
+<h3 id="h3-playlist-system" class="relative">
+    <div class="absolute heading-anchor" id="playlist-system"></div>
+    Playlist System
+  </h3>
+  
+<p>All of the cutscene related stuff (video cutscenes, conversations) got a restructure! Both now extend the Cutscene class which is pretty understandable.</p>
+<p>Video Cutscenes are no longer a statically accessible class, so it gets treated as a new object.</p>
+<p>The conversation systems are almost the same, just adapted to the new structure.</p>
+<p>So now all cutscenes are handled the same way, which is more structurally sound. Before, the different types of cutscenes always differed from each other and it felt just wrong. If you were making an ambitious mod, it got really tedious to manage 3 different types of cutscenes at once.</p>
+<p>On top of that, the current <code>CutsceneType</code>, which defines the position of the song of the video cutscene, is now replaced with a new one that actually defines the type of cutscene. Since we’ve got a better structure for cutscenes, we can use it for something new!</p>
+<p>Say hello to the <strong>Cutscene Queues</strong>!</p>
+<p>A cutscene queue serves as a handler for playing multiple cutscenes in a row, so you won’t have to do it yourself with a bunch of variables. It’s basically like a playlist of sorts!</p>
+<p>It works really simply too! You just create a queue variable, queue the cutscenes and then play it!</p>
+<img src="/img/2026-12-17/pre5 cutscenes queue.png" style="width:1000px;"/>
+</img>
+<p>Oops, I think you might have noticed something else… what is the cutscene player?</p>
+<p>Cutscene player is like a class for playing queues and cutscenes. It also lets you set a queue for autoplay! Setting a cutscene for autoplay makes it (obviously) autoplay your queue depending on the song state you passed, but if it doesn’t meet your needs you can just use playQueue.</p>
+<h3 id="h3-cutscenes-backwards-compatibility" class="relative">
+    <div class="absolute heading-anchor" id="cutscenes-backwards-compatibility"></div>
+    Cutscenes Backwards Compatibility
+  </h3>
+  
+<p>The overhaul is still pretty much backwards compatible, but there are two cases where something might break…</p>
+<p>A bunch of new script events were added, and for better structure, some of the dialogue events were replaced with cutscene events. Due to that, the CUTSCENE_ADVANCE key was renamed to CUTSCENE_NEXT so it would make more sense at a glance... (sorry!)</p>
+<p>However, conversations and video cutscenes will most likely still work properly!</p>
+<p>There is a bunch of stuff that needs more work, but it's already good enough to be used! The potential for a fully fledged cutscene system, and how many doors it would open for mods, is through the roof! Soon enough we’re going to have a lot more useful additions to this system, so this won’t be the only time you’ll see the cutscene overhaul in the works! Stay tuned, and see you later.</p>
+<h2 id="h2-general-backwards-compatibility" class="relative">
+    <div class="absolute heading-anchor" id="general-backwards-compatibility"></div>
+    General Backwards Compatibility
+  </h2>
+  
+<p>Hello! Moon again for the third time!! I fixed a bunch of import errors and other issues for mods based on the old structure of things, so, you should experience even less errors with your beloved mods compared to Preview #4!</p>
+<h2 id="h2-how-can-i-try-this-for-myself" class="relative">
+    <div class="absolute heading-anchor" id="how-can-i-try-this-for-myself"></div>
+    How can I try this for myself?
+  </h2>
+  
+<p>Hey, Hundrec here to drop the test builds.</p>
+<p>These features will only be officially released with the next major update, but you can try all of them <strong>right now</strong> in our newest test build, for both Desktop and Mobile platforms!</p>
+<p>Keep in mind, you can access the Editors on Desktop platforms by pressing the tilde key (~), and the Mod Menu on all platforms by going to the Options Menu.</p>
+<p><strong>[WINDOWS]</strong> Mod Menu Playtest Build (v0.9 Feature Preview #5) - <a rel="external" href="https://drive.google.com/file/d/1Bn8K3BHzSuzoE3hiL1TIrl_vrQBmorMq/view?usp=sharing">Google Drive</a> | <a rel="external" href="https://www.dropbox.com/scl/fo/znu6shz4mxdg32es69glj/ABZ3Pd-rQ3PacIJlV5C-_pk?rlkey=lbebgscs5ku2r9nio0aud16o0&amp;st=43eo3fnm&amp;dl=0">Dropbox</a></p>
+<p><strong>[MACOS]</strong> Mod Menu Playtest Build (v0.9 Feature Preview #5) - <a rel="external" href="https://drive.google.com/file/d/1RNnY0QseKnhZTxx6WQjJgsSKEzp0d6qz/view?usp=sharing">Google Drive</a> | <a rel="external" href="https://www.dropbox.com/scl/fo/znu6shz4mxdg32es69glj/ABZ3Pd-rQ3PacIJlV5C-_pk?rlkey=lbebgscs5ku2r9nio0aud16o0&amp;st=43eo3fnm&amp;dl=0">Dropbox</a></p>
+<p><strong>[LINUX]</strong> Mod Menu Playtest Build (v0.9 Feature Preview #5) - <a rel="external" href="https://drive.google.com/file/d/1TbRxPXge3LlX7zW2fTYb-wQVxyoKL2Ft/view?usp=sharing">Google Drive</a> | <a rel="external" href="https://www.dropbox.com/scl/fo/znu6shz4mxdg32es69glj/ABZ3Pd-rQ3PacIJlV5C-_pk?rlkey=lbebgscs5ku2r9nio0aud16o0&amp;st=43eo3fnm&amp;dl=0">Dropbox</a></p>
+<p><strong>[iOS]</strong> Preview #5 on TestFlight - <a rel="external" href="https://testflight.apple.com/join/B3Fa3uut">TestFlight link</a></p>
+<p><strong>[ANDROID]</strong> Preview #5 on Google Play - <a rel="external" href="https://play.google.com/store/apps/details?id=me.funkin.fnf">Sign Up on Google Play Store Page</a></p>
+<p><strong>CPPIA SDK</strong> (for modders; all platforms) - <a rel="external" href="https://drive.google.com/drive/folders/1Z-XYM_eVlAwReihvffIeCppbTo5wVkFD?usp=sharing">Google Drive</a> | <a rel="external" href="https://www.dropbox.com/scl/fo/dzdtjzjl50g3nkgdzw3vr/ACNloKc0Cw7YfNALtPCvmg4?rlkey=46j6uge5c4clq1ld19092qi1o&amp;st=byn54ui5&amp;dl=0">Dropbox</a></p>
+<p>We invite you to download this build, try it out with all your mods, and give us your feedback! You can contribute to development by reporting bugs and leaving suggestions on our <a rel="external" href="https://github.com/FunkinCrew/Funkin/issues">GitHub issues page</a>.</p>
+<p>Just a few weeks out from the big update, we are still improving the game based on your valuable feedback, so please keep those reports coming!</p>
+<p>Now back to Moon with the song for today!</p>
+<p><br><br><br><br><br></p>
+<p>Here’s a little song the Mobile Team picked for you to listen to while you install the new builds!</p>
+<div >
+  <iframe style=" width: 100%; height: 480px;"
+    src="https://www.youtube-nocookie.com/embed/Yt8I6RgNavc"
+    webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+</div>
+<p>Happy freaky holidays!!<br>
+<em>Moon and the Mobile Team</em></p>
+
+
+  <script>
+    const toc = document.getElementsByClassName('sticky toc')[0];
+    const close_toc = () => toc.open = false;
+
+    const h1 = document.getElementsByTagName('h1');
+  </script>
+
+</article>
+
+<div class="flex flex-row gap-2 my-4">
+
+  
+  <button type="button" width="100%" onclick="window.location.href='https:&#x2F;&#x2F;funkin.me&#x2F;blog&#x2F;2026-11-14&#x2F;'" class="px-4 py-3 bg-primary text-white rounded-lg grow basis-0">
+    Previous Post <br> WEEK OF 2026&#x2F;11&#x2F;14 - Programmer Presentation - Public Playtesting for Preview #4
+  </button>
+  
+
+  <button type="button" width="100%" onclick="window.location.href='https://funkin.me/blog/'" class="px-4 py-3 bg-primary text-white rounded-lg grow basis-0">
+    Return to blog
+  </button>
+
+  
+
+</div>
+
+
+  </main>
+
+  <footer class="my-8">
+    <div class="flex flex-row justify-center gap-1">
+      <a href="https://www.youtube.com/@FNF_Developers">
+        <i class="i-mdi-youtube"></i>
+      </a>
+      <a href="https://x.com/fnf_developers">
+        <i class="i-mdi-twitter"></i>
+      </a>
+      <a href="https://github.com/FunkinCrew">
+        <i class="i-mdi-github"></i>
+      </a>
+    </div>
+    <!--div align='center'>
+      <a href='https://www.free-website-hit-counter.com'>
+        <img src='https://www.free-website-hit-counter.com/c.php?d=9&id=145132&s=36' border='0'
+          alt='Free Website Hit Counter'>
+      </a>
+      <br />
+      <small>
+        <a href='https://www.free-website-hit-counter.com' title="Free Website Hit Counter">
+          Free website hit counter
+        </a>
+      </small>
+  </div-->
+  </footer>
+
+</body>
+
+</html>
